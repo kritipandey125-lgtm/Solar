@@ -13,7 +13,6 @@ The project focuses on making space exploration more visual and educational by r
 HTML / CSS / JavaScript 
 React / Node.js / Python 
 
- LInk: file:///C:/Users/Dell/OneDrive/Desktop/Solar/index45.html
 
 <img width="1822" height="887" alt="image" src="https://github.com/user-attachments/assets/cdc113ce-a52e-4168-b299-4fe18b5ab0cb" />
 
